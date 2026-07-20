@@ -182,3 +182,53 @@ ul li a{
 }
 
 /* hero section is end :  */
+
+
+/** Meet the speaker section  is  start : */
+
+.speakers-section{
+    
+    padding:5rem 4% 8.5rem;
+}
+
+.speaker-title{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+.speaker-title h2{
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #000102;
+}
+
+/* speaker-container:  */
+.speakers-container{
+    margin-top: 3.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:2rem;
+    padding:0 3.5rem;
+
+}
+
+.speaker-box{
+    background-color:#FFFFFF;
+    border:1px solid #E5E7EB;
+    border-radius: 12px;
+}
+
+.speaker-box img{
+    width: 100%;
+    object-fit: cover;
+    border-radius:12px 12px 0 0  ;
+}
+
+.speaker-details{
+    padding:1.5rem;
+}
+.speaker-details h2 {
+    margin: 0.5rem 0;
+}
+
+/* speaker section is end   */
