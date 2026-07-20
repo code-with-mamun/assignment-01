@@ -426,38 +426,9 @@ ul li a{
     cursor: pointer;
 }
 
-/** faq-section is start */
 
-/* footer section :  */
 
-#footer-section{
-    background-color: #0D1B2A;
-    padding: 55px 60px 65px;
-}
 
-/* footer top:  */
-
-.footer-top{
-    display: flex;
-    justify-content: space-around;
-}
-
-/* socile-icon container :  */
-
-.social-icon {
-    display: flex;
-  align-items: center;
-  gap: 18px;
-  border-right: 1px solid #1e293b;
-  padding-right: 24px;
-    
-}
-.social-icon a{
-  color: #94a3b8;
-  font-size: 18px;
-  text-decoration: none;
-  
-}
 
 /** Hackathon & Sponsors Section Styles */
 .hackathon-section {
