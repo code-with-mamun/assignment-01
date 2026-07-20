@@ -232,3 +232,196 @@ ul li a{
 }
 
 /* speaker section is end   */
+
+
+/* pricing-section is strat */
+
+.pricing-section{
+    padding: 0 4% 3.1rem;
+}
+
+/* pricing content :  */
+.pricing-content{
+    /* border: 1px solid red; */
+    padding: 0 4.5% 6%;
+}
+
+/* pricing-title :  */
+.pricing-title {
+    display: grid;
+    justify-content: center;
+    gap:12px;
+
+}
+.pricing-title h2{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #0D1B2A;
+    text-align: center;
+}
+.pricing-title p{
+    color:#575757;
+    font-size: 1rem;
+    text-align: center;
+}
+
+
+.pricing-container{
+    /* border: 1px solid blue; */
+    /* padding-top: 3rem; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:1.5rem;
+    padding:3rem 5rem 0;
+
+}
+
+.pricing-box{
+    border: 1px solid #E5E7EB;
+    border-radius: 13px;
+    padding:2rem;
+    background-color: #FFFFFF;
+}
+
+.pricing-head{
+    
+
+}
+.pricing-head p{
+    font-size: 13px;
+    font-weight: 700;
+    color: #888888;
+}
+.pricing-head h2 {
+    font-size: 2.7rem;
+    font-weight: bold;
+    color: #0D1B2A; 
+    margin: 8px 0 4px 0 ;
+}
+
+.pricing-details{
+    padding: 0 0 0 1rem;
+}
+.li::marker{
+    color: #2563EB;
+}
+
+.li{
+    font-size: 14px;
+    font-weight: 400;
+    color: #333333;
+    margin: 10px 0;
+}
+
+/*  1st spot card btn:  */
+.pricing-action{
+    margin:20px 0;
+     
+
+}
+.pricing-standard-btn{
+   
+    font-size: 0.9rem;
+    color: #2563EB;
+    padding:11px 70px;
+    font-weight: 600;
+    width:100%;
+    border: 1px solid #2563EB;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    
+
+}
+.pricing-standard-btn:hover{
+    cursor:pointer;
+}
+
+
+/* 2nd card :  */
+#pricing-pro{
+    border:1px solid #0D1B2A;
+    border-radius: 12px;
+    background-color: #0D1B2A;
+}
+
+#pricing-pro-head h2 {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color:#FFFFFF;
+    margin: 8px 0 4px 0;
+
+}
+#pricing-pro-head .person{
+    color: #fff;
+    opacity: 50%;
+
+}
+
+#pricing-pro-details ul li{
+    font-size: 14px;
+    color: #FFFFFF;
+    opacity: 80%;
+    margin:10px 0;
+}
+
+#pricing-pro-details{
+    padding: 0 0 0 1rem;
+}
+
+
+#pricing-pro-details ul li::marker {
+    color:#60A5FA;
+}
+
+
+/* 2nd card button :  */
+.pricing-pro-action{
+    margin: 20px 0;
+}
+
+.get-pro{
+    font-size: 14px;
+    color: #FFFFFF;
+    font-weight: 600;
+    padding: 11px 80px;
+    width: 100%;
+    border:1px solid #2563EB;
+    border-radius: 0.5rem;
+    background-color: #2563EB;
+}
+
+.get-pro:hover{
+    cursor:pointer;
+}
+
+
+/* 3rd cars start :  */
+#pricing-team-card{
+    border: 1px solid #E5E7EB;
+    background-color: #F8F9FB;
+}
+
+.pricing-team-head{
+
+}
+
+ 
+/* card -3  spot-team-btn */
+.pricing-team-action{
+    margin: 20px 0;
+}
+
+#team-btn{
+    font-size: 14px;
+    font-weight: 600;
+    color: #0D1B2A;
+    padding: 11px 80px;
+    border: 1px solid #0D1B2A;
+    border-radius: 8px;
+    width:100%;
+
+
+}
+#team-btn:hover{
+    cursor: pointer;
+}
